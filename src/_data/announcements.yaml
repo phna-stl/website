@@ -1,22 +1,31 @@
 items:
-  - date: 2026-11-15
-    title: PHNA Holiday Party
-    description: Our annual PHNA holiday party is this Thursday! It's at 6 PM at
-      Valor Villages (formerly Bethel Church), 5401 S. Kingshighway Blvd. We'll
-      have food catered by Onesto, beverages, desserts, games, and plenty of
-      holiday cheer! We ask that you please bring a small toy or clothing (even
-      items such as socks or underwear) as a donation for homeless outreach
-      through Valor Villages.
-    author: Mark Richter
-    category: Events
-  - date: 2026-11-02
-    description: Century home plaques are available again in the [PHNA website
-      store](https://phna-stl.square.site/), but only through December 4.
-      Designed by PHNA and created by The Done Dept., each plaque is made from
-      aluminum, 8"x8" in size and comes with pre-drilled holes for installation.
-    title: Century Home Plaques are Back!
+  - date: 2026-12-06
+    title: Board of Directors Election
+    description: >-
+      Election results are in! At our November meeting, we held our election for
+      the board. Here’s our new PHNA Board of Directors for 2027.
+
+      * Derrick Neuner, President
+
+      * Megan Simmons, Vice President
+
+      * Mark Richter, Corresponding Secretary
+
+      * Jessica Harris, Director
+
+      * Emily Hickner-Mantia, Director
+
+      * Mackenzie Thomas, Director
     author: Mark Richter
     category: Announcements
+  - date: 2026-12-06
+    title: Solstice Happy Hour
+    description: Join PHNA and your neighbors for our annual winter solstice
+      celebration, Thursday, December 17, from 5-7 PM at [Novella Wine
+      Bar](https://novellawinebar.com/), 5510 South Kingshighway Blvd. It’s
+      always a great time!
+    author: Mark Richter
+    category: Events
   - date: 2026-10-30
     title: Membership Renewals
     description: It's membership renewal time! Renew now, and your membership is
